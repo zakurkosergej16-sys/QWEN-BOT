@@ -1,0 +1,7 @@
+name = "qwen-bot"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[kv_namespaces]]
+binding = "PROMO_KV"
+id = "dc11fbe5ccb74a4792a32f9fe5c06ebd"
